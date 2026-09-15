@@ -1,3 +1,6 @@
-window_scale_setting++;
-clamp(window_scale_setting, 1, get_maximum_screen_scale());
-update_window_size();
+if (debug_enabled) {
+	audio_stop_all();
+	latest_quip = "";
+	global.has_head = false;
+	transition_room(rm_mdb_2_8);
+}

@@ -16,7 +16,7 @@ animated = false;
 deform_level = 1;
 has_square_shape = true;
 has_darker_particles = false;
-particle_frequency = 4;
+particle_frequency = 2;
 	
 // Sound Variables
 step_sound = snd_step_leaf;

@@ -273,6 +273,7 @@ function create_particles(_total_particles, _particle_type = undefined, _particl
 				image_rotation =  -_horizontal_direction;
 				has_cape = _has_cape;
 				
+				image_angle = 15 * image_rotation;
 				hspeed += _horizontal_direction;
 				hspeed /= 2;
 				vspeed -= 1;
@@ -282,7 +283,6 @@ function create_particles(_total_particles, _particle_type = undefined, _particl
 			_horizontal_direction *= -1;
 			set_engine_speeds(hspeed, vspeed, gravity, terminal_velocity, image_speed);
 			
-			image_angle = 15 * image_rotation;
 			image_xscale *= _scale;
 			image_yscale *= _scale;
 			if (_scale != 1) { image_blend = c_white; }

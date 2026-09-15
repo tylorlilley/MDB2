@@ -120,10 +120,15 @@ function room_data(_room = room) {
 		rm_mdb_2_8_modified: { world: WORLDS.FOREST,  title: "Topsoil", is_cutscene: false, is_classic: false },
 		rm_mdb_2_8_modified_2: { world: WORLDS.FOREST,  title: "Linking Logs", is_cutscene: false, is_classic: false },
 		rm_mdb_3_2_modified: { world: WORLDS.FACTORY,  title: "Sawmill", is_cutscene: false, is_classic: false },
+		rm_mdb_3_3_modified: { world: WORLDS.FACTORY,  title: "Garbage Chute", is_cutscene: false, is_classic: false },
+		rm_mdb_3_2_modified_1: { world: WORLDS.FACTORY,  title: "Circular Logic", is_cutscene: false, is_classic: false },
+		rm_mdb_3_2_modified_1: { world: WORLDS.FACTORY,  title: "Circular Logic", is_cutscene: false, is_classic: false },
 		rm_mdb_4_1_modified: { world: WORLDS.FORTRESS,  title: "Rank and File", is_cutscene: false, is_classic: false },
 		rm_mdb_4_4_modified: { world: WORLDS.FORTRESS,  title: "Lava Tubes", is_cutscene: false, is_classic: false },
+		rm_mdb_4_2_modified: { world: WORLDS.FORTRESS,  title: "Coppers on Parade", is_cutscene: false, is_classic: false },
+		rm_mdb_4_2_modified_1: { world: WORLDS.FORTRESS,  title: "Cannon Fodder", is_cutscene: false, is_classic: false },
 		rm_mdb_5_6_modified: { world: WORLDS.NIGHT,  title: "Darkness Falls", is_cutscene: false, is_classic: false },
-			
+		
 		// World Transition Cutscenes
 		rm_intro: { world: WORLDS.BEACH,  title: "Intro", is_cutscene: true , is_classic: false },
 		rm_intro_eih: { world: WORLDS.BEACH,  title: "EIH Intro", is_cutscene: true, is_classic: false },

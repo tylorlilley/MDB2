@@ -76,6 +76,7 @@ Push sounds when pushing a block and it stops moving due to running into somethi
 -- Implemented but figure out if this makes sense or matches the original cadence
 
 // FUTURE IDEAS
+Power up - rope that you can throw upwards to make a ladder somewhere
 Portal loops linking more than just a pair
 Make gears destroy robots instead of being blocked by them
 Horizontal ladders?

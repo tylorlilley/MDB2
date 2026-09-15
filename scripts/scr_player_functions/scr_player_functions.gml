@@ -1377,7 +1377,7 @@ draw_cape_graphics = function(_x_offset = 0, _y_offset = 0, _image_alpha = undef
 	draw_sprite_ext(cape_sprite_index, cape_image_index, _cape_x + _cape_x_offset + _x_offset, _cape_y + virtual_y_offset + _y_offset, _cape_image_x_scale, 1, 0, image_blend, _image_alpha);
 }
 
-draw_head_graphics = function(_draw_x = 0, _draw_y = 0, _head_sprite) {
+draw_head_graphics = function(_draw_x = 0, _draw_y = 0, _head_sprite = spr_head_leni) {
 	var _head_scale = 26 / sprite_get_height(_head_sprite), _x_offset = 9, _y_offset = 11, _angle = 0;
 	
 	if (_head_sprite == spr_head_leni) { _x_offset += 1; _y_offset -= 1; }
