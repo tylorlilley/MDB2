@@ -1469,7 +1469,7 @@ do_player_object_collisions = function(_skip_portals = false) {
 		}
 	
 		// Get Destroyed From Adjacent Lethal Objects
-		if (is_grounded_state()) {
+		if (is_grounded_state() || state == PLAYER_STATES.CLIMB) {
 			// Destroy if Standing on Lethal Object and No Other Solids
 		
 			var _ground_objects = get_ground_objects(), _safe = false, _damaged = false;

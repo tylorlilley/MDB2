@@ -19,6 +19,8 @@ destroy_with_particle = function(_is_lava = false) {
 		_part.image_index = 0;
 		_part.image_alpha = image_alpha;
 		_part.sprite_index = spr_particle_debris_dark;
+		_part.sprite_index = spr_particle_debris_dark;
+		_part.has_left_solid = true;
 	}
 	instance_destroy();
 }
